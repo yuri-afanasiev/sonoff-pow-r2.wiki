@@ -17,6 +17,6 @@
 ### [Управление реле](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/MQTT-Управление-реле)
 ### [Показания CSE7766](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/MQTT-Показания-CSE7766) 
 ### [Управление светодиодом](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/MQTT-Управление-светодиодом)
-### [Управление сенсорной кнопкой](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/MQTT--Управление--кнопкой)
+### [Управление кнопкой](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/MQTT--Управление--кнопкой)
 ### [Запоминать состояние реле](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/MQTT--Запоминать-состояние-реле)
 ### [Status](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/MQTT-Status)
