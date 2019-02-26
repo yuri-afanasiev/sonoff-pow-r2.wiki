@@ -1,6 +1,6 @@
 #### Запрос 
 `/energy`
-
+#### Ответ 
 Параметры 
 - voltage Напряжение 
 - current Ток
@@ -15,7 +15,7 @@
 ### (Уровень устройства)
 ` Topic /home/room2/boiler/sonoff-pow2/energy  `
     
-#### Ответ 
+
 `/home/room2/boiler/sonoff-pow2/energy/status`
 
   `{"voltage":"219.82","current":"0.00","active_power":"0.00","apparent_power":"0.00","reactive_power":"0.00","power_factor":"100.00","energy":"13327.51"}
