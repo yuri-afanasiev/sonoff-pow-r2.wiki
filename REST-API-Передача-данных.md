@@ -1,14 +1,19 @@
-#### ThingSpeak
+## ThingSpeak
+![Настройки ThingSpeak](https://raw.githubusercontent.com/yuri-afanasiev/sonoff-pow-r2/master/doc/2.0_9.jpg)
+### Протокол передачи данных HTTP GET
 - Field 1 (Напряжение)
 - Field 2 (Ток)
 - Field 3 (Активная мощность)
 - Field 4 (Полная мощность)
 - Field 5 (Реактивная мощность)
 - Field 6 (Коэффициент мощности)
-- Field 7 (Энергия)
+- Field 7 (Энергия kwh)
+- Field 8 (relay status)
 
-
-#### Narodmon
+## Narodmon
+![Настройки Narodmon](https://raw.githubusercontent.com/yuri-afanasiev/sonoff-pow-r2/master/doc/2.0_10.jpg)
+### Протокол передачи данных HTTP POST
+### Формат передачи данных json
 - RSSI (Показатель уровня принимаемого сигнала) 
 - U1 (Напряжение)
 - I1 (Ток)            
@@ -17,10 +22,12 @@
 - W3 (Реактивная мощность)   
 - power_factor (Коэффициент мощности)        
 - energy (Энергия)            
-         
+- relay (relay status)        
+
  
-#### Свой сервер
-##### Формат передачи данных json
+## Свой сервер
+![Свой сервер](https://raw.githubusercontent.com/yuri-afanasiev/sonoff-pow-r2/master/doc/2.0_11.jpg)
+### Протокол передачи данных HTTP GET
 - id (ChipId)
 - voltage (Напряжение)
 - current (Ток) 
@@ -28,16 +35,15 @@
 - apparent_power (Полная мощность)
 - reactive_power (Реактивная мощность)
 - power_factor (Коэффициент мощности)  
-- energy (Энергия)   
+- energy (Энергия kwh)   
 - relay_status  (Состояние реле 0-off 1-on)              
 - led_status (Состояние светодиода 0-off 1-on)     
-- button_status (Состояние кнопки 0-off 1-on)      
-- vcc (Напряжение питания)       
+- button_status (Состояние кнопки 0-off 1-on)   
 - rssi (Показатель уровня принимаемого сигнала)  
 
-#### Запрос для записи данных
+## Запрос для записи данных
  `/sending_data `
-#### Параметры
+### Параметры
 - on_off_thingspeak           (0-off 1-on) 
 - api_key_thingspeak          (Ключ для записи показаний)
 - interval_time_thingspeak    (Частота отправки)
@@ -45,15 +51,17 @@
 - interval_time_narodmon      (Частота отправки)
 - on_off_your_server          (0-off 1-on)
 - interval_time_your_server   (Частота отправки)
-- host_your_server 
-- port_your_server 
-- url_your_server 
+- host_your_server            (host)
+- port_your_server            (port)
+- url_your_server             (url)
 
-#### Например 
+### Например 
 `http://192.168.1.7/sending_data?on_off_thingspeak=1&api_key_thingspeak=&interval_time_thingspeak=60&on_off_narodmon=1&interval_time_narodmon=300&on_off_your_server=0&interval_time_your_server=0&host_your_server=&port_your_server=&url_your_server=`
 
-#### Запрос для чтения данных 
+### Запрос для чтения данных 
  `/sending_data_json `
 
-#### Ответ  `{"on_off_thingspeak":"1","api_key_thingspeak":"","interval_time_thingspeak":"60","on_off_narodmon":"1","interval_time_narodmon":"300","on_off_your_server":"0","interval_time_your_server":"0","host_your_server":"","port_your_server":"","url_your_server":""}`
+### Ответ 
+ 
+`{"on_off_thingspeak":"1","api_key_thingspeak":"","interval_time_thingspeak":"60","on_off_narodmon":"1","interval_time_narodmon":"300","on_off_your_server":"0","interval_time_your_server":"0","host_your_server":"","port_your_server":"","url_your_server":""}`
 
