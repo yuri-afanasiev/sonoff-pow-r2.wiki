@@ -13,7 +13,7 @@
 - name (Имя устройства)
 - group (room1 ... room20)
 
-#### Например 
+### Например 
  ` /api19?on_off=1&server_mqtt=&port=&username_mqtt=&password_mqtt=&name=switch&group=room1  `
 
 ### Ответ
