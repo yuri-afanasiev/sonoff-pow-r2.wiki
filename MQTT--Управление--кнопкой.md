@@ -3,15 +3,15 @@
 
 ## Нажатие на кнопку  при подключенном mqtt
 
-### activated - откуда было выполнено действие:
+activated - откуда было выполнено действие:
 - 0-Кнопка
 - 1-Web
 - 2-Mqtt
-#### Включение  
+### Включение  
 ` Topic /home/room2/boiler/sonoff-pow2/relay/status`
 
 `Message  {"status":"1","activated":"0"} `
-#### Выключение
+### Выключение
 ` Topic /home/room2/boiler/sonoff-pow2/relay/status`  
 
 `Message  {"status":"0","activated":"0"}`
@@ -26,65 +26,65 @@
 ## Например
 ![](https://raw.githubusercontent.com/yuri-afanasiev/sonoff-pow-r2/master/doc/2.png)
 
-### (Уровень устройства)
-#### Включение 
-``` Topic /home/room2/boiler/sonoff-pow2/button ```
+## (Уровень устройства)
+### Включение 
+`Topic /home/room2/boiler/sonoff-pow2/button `
 
-``` Message {"status":"1"} ```
+` Message {"status":"1"} `
 
-#### Ответ
-``` Topic /home/room2/boiler/sonoff-pow2/button/status ```
+### Ответ
+` Topic /home/room2/boiler/sonoff-pow2/button/status `
    
-``` Message {"status":"1","activated":"2"} ```
+` Message {"status":"1","activated":"2"} `
 
-#### Выключение
-``` Topic /home/room2/boiler/sonoff-pow2/button  ```    
+### Выключение
+` Topic /home/room2/boiler/sonoff-pow2/button  `   
 
-``` Message {"status":"0"} ```
+` Message {"status":"0"} `
 
-#### Ответ
-``` Topic /home/room2/boiler/sonoff-pow2/button/status  ```
+### Ответ
+` Topic /home/room2/boiler/sonoff-pow2/button/status  `
 
-``` Message {"status":"0","activated":"2"} ```
+` Message {"status":"0","activated":"2"} `
 
-### (Уровень комнаты)
-#### Включение 
-``` Topic /home/room2/sonoff-pow2/button ``` 
+## (Уровень комнаты)
+### Включение 
+` Topic /home/room2/sonoff-pow2/button ``` 
   
-``` Message {"status":"1"} ```
+`Message {"status":"1"} `
 
-#### Ответ
-``` Topic /home/room2/boiler/sonoff-pow2/button/status ```
+### Ответ
+` Topic /home/room2/boiler/sonoff-pow2/button/status `
 
-``` Message {"status":"1","activated":"2"} ```
+`Message {"status":"1","activated":"2"} `
 
-#### Выключение 
-``` Topic /home/room2/sonoff-pow2/button ```     
+### Выключение 
+` Topic /home/room2/sonoff-pow2/button `     
 
-``` Message {"status":"0"} ```
+` Message {"status":"0"} `
 
-#### Ответ 
-``` Topic /home/room2/boiler/sonoff-pow2/button/status ``` 
+### Ответ 
+` Topic /home/room2/boiler/sonoff-pow2/button/status `
   
-``` Message {"status":"0","activated":"2"} ```
+` Message {"status":"0","activated":"2"} `
 
-###  (Уровень дома)
-#### Включение 
-```Topic /home/sonoff-pow2/button ``` 
+##  (Уровень дома)
+### Включение 
+`Topic /home/sonoff-pow2/button `
   
-``` Message {"status":"1"}```
+` Message {"status":"1"}`
 
-#### Ответ 
-``` Topic /home/room2/boiler/sonoff-pow2/button/status ``` 
+### Ответ 
+` Topic /home/room2/boiler/sonoff-pow2/button/status `
 
-``` Message {"status":"1","activated":"2"} ```
+` Message {"status":"1","activated":"2"} `
 
-#### Выключение
-` Topic /home/sonoff-pow2/button  `
+### Выключение
+` Topic /home/sonoff-pow2/button `
 
-``` Message {"status":"0"} ```
+` Message {"status":"0"} `
 
-#### Ответ 
+### Ответ 
 ` Topic /home/room2/boiler/sonoff-pow2/button/status  `
 
 ` Message {"status":"0","activated":"2"} `
