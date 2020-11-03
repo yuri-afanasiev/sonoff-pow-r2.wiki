@@ -68,3 +68,28 @@
 ` Topic /home/sonoff-pow2/relay/status  `
 
 ` Message  {"status":"0","activated":"2"}`
+
+# Запрос на включения таймера (Уровень устройства)
+`/relay/timer`
+- time (время до отключения реле в секундах) 
+
+### Например
+` Topic /home/sonoff-pow2/relay/timer`
+
+` Message  {"time":"30"}`
+### Ответ 
+` Topic /home/sonoff-pow2/relay/status`
+
+` Message  {"status":"1","activated":"3"}`
+
+activated - откуда было выполнено действие:
+- 3-Timer
+
+# Запрос на сброс таймера
+`/relay/timer/off`
+### Например
+` Topic /home/sonoff-pow2/relay/timer/off`
+### Ответ 
+` Topic /home/sonoff-pow2/relay/status`
+
+` Message  {"status":"0","activated":"3"}`
