@@ -1,5 +1,5 @@
-### Ниже приводятся все методы для работы с SONOFF POW R2
- ## REST API
+## Документация для текущей версии
+# REST API
 ### [Обновление](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/REST-API-Обновление)
 ### [Перезагрузка](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/REST-API-Перезагрузка)
 ### [Управление реле](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/REST-API-Управление-реле)
@@ -11,7 +11,7 @@
 ### [Настройки системы (MESH)](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/REST-API-Настройки-системы) 
 ### [Показания CSE7766](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/REST-API-Показания-CSE7766) 
 ### [Передача данных](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/REST-API-Передача-данных)
-## MQTT
+# MQTT
 ### [Обновление](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/MQTT-Обновление)
 ### [Перезагрузка](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/MQTT-Перезагрузка)
 ### [Управление реле](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/MQTT-Управление-реле)
