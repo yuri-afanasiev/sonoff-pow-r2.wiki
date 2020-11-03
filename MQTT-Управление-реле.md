@@ -2,62 +2,69 @@
 `/relay`
 
 ## Параметры 
-- status 0 - OFF 1 - ON
+- status (0 - OFF 1 - ON)
 
 ## Например
 ![](https://raw.githubusercontent.com/yuri-afanasiev/sonoff-pow-r2/master/doc/2.png)
 ### (Уровень устройства)
-#### Включение
+### Включение
 `Topic /home/room2/boiler/sonoff-pow2/relay`
 
 `Message  {"status":"1"}`
-#### Ответ 
+### Ответ 
 ` Topic /home/room2/boiler/sonoff-pow2/relay/status `
 
 `Message  {"status":"1","activated":"2"}`
-#### Выключение
+
+#### activated - откуда было выполнено действие:
+- 0-Кнопка
+- 1-Web
+- 2-Mqtt
+- 3-Timer
+
+### Выключение
 `Topic /home/room2/boiler/sonoff-pow2/relay  `
 
 `Message  {"status":"0"}`
-#### Ответ 
+### Ответ 
 `Topic /home/room2/boiler/sonoff-pow2/relay/status  `
 
 ` Message  {"status":"0","activated":"2"}`
 
-### (Уровень комнаты)
-- На команды реагируют все выключатели которые находятся в комнате
-#### Включение
-` Topic /home/room1/sonoff-touch/relay `
+## (Уровень комнаты)
+- На команды реагируют все pow2 которые находятся в комнате
+### Включение
+` Topic /home/room1/sonoff-pow2/relay `
 
 ` Message  {"status":"1"}`
-#### Ответ
+### Ответ
 ` Topic /home/room2/sonoff-pow2/relay/status  `
 
 ` Message  {"status":"1","activated":"2"}`
-#### Выключение
+### Выключение
 ` Topic /home/room2/sonoff-pow2/relay `   
 
 ` Message  {"status":"0"}`
-#### Ответ
+### Ответ
 `Topic /home/room2/sonoff-pow2/relay/status`
 
 ` Message  {"status":"0","activated":"2"}`
 
-### (Уровень дома)
-- На команды реагируют все выключатели которые находятся в доме
-#### Включение  
+## (Уровень дома)
+- На команды реагируют все pow2 которые находятся в доме
+### Включение  
 ` Topic /home/sonoff-pow2/relay`
 
 ` Message  {"status":"1"}`
-#### Ответ 
+### Ответ 
 `Topic /home/sonoff-pow2/relay/status ` 
 
 ` Message  {"status":"1","activated":"2"}`
-#### Выключение 
+### Выключение 
 `Topic /home/sonoff-pow2/relay `      
 
 `Message  {"status":"0"}`
-#### Ответ 
+### Ответ 
 ` Topic /home/sonoff-pow2/relay/status  `
 
 ` Message  {"status":"0","activated":"2"}`
