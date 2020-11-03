@@ -9,3 +9,5 @@
 
 #### Ответ
 `{"status":"1"}`
+## Web-интерфейс
+![Обновление](https://raw.githubusercontent.com/yuri-afanasiev/AFYU/master/doc/img/Обновление.jpg)
