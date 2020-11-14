@@ -22,9 +22,19 @@
 - W3 (Реактивная мощность)   
 - power_factor (Коэффициент мощности)        
 - energy (Энергия)            
-- relay (relay status)        
+- relay (relay status)  
+      
+## Emoncms
+ ![Emoncms](https://raw.githubusercontent.com/yuri-afanasiev/sonoff-pow-r2/master/doc/img/2.02.jpg)
+- voltage (Напряжение)
+- current (Ток) 
+- active_power (Активная мощность)   
+- apparent_power (Полная мощность)
+- reactive_power (Реактивная мощность)
+- power_factor (Коэффициент мощности)  
+- energy (Энергия kwh)   
+![Emoncms](https://raw.githubusercontent.com/yuri-afanasiev/sonoff-pow-r2/master/doc/img/2.01.jpg)
 
- 
 ## Свой сервер
 ![Свой сервер](https://raw.githubusercontent.com/yuri-afanasiev/sonoff-pow-r2/master/doc/2.0_11.jpg)
 ### Протокол передачи данных HTTP GET
@@ -54,6 +64,13 @@
 - host_your_server            (host)
 - port_your_server            (port)
 - url_your_server             (url)
+- on_off_emoncmson (1/ off 0 emoncms)
+- api_key_emoncms (API Key emoncms)
+- interval_time_emoncms (Интервал отправки emoncms)
+- host_emoncms_server (host emoncms)
+- port_emoncms_server (httpPort emoncms)   
+- url_emoncms_server  (url emoncms) 
+- node_emoncms_server (node emoncms)  
 
 ### Например 
 `http://192.168.1.7/sending_data?on_off_thingspeak=1&api_key_thingspeak=&interval_time_thingspeak=60&on_off_narodmon=1&interval_time_narodmon=300&on_off_your_server=0&interval_time_your_server=0&host_your_server=&port_your_server=&url_your_server=`
