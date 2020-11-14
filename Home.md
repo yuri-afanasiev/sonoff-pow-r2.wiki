@@ -1,4 +1,5 @@
 ## Документация для текущей версии
+### Возможны неправильные данные по energy_kwh
 # REST API
 ### [Обновление](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/REST-API-Обновление)
 ### [Перезагрузка](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/REST-API-Перезагрузка)
