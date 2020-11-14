@@ -12,4 +12,6 @@
 
 - ### Перейти в программе Arduino IDE в Скетч -> Экспорт бинарного файла 
 
+![2](https://raw.githubusercontent.com/yuri-afanasiev/sonoff-pow-r2/master/doc/img/2.04.jpg)
+
 - ### Файл с расширением .bin появится в папке с кодом
