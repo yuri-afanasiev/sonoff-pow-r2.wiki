@@ -1,4 +1,3 @@
-# Как собрать bin файл
 - ### Установить [Arduino IDE](https://www.arduino.cc/en/Main/Software)  (Версия прошивки 2.01 собиралась в Arduino IDE 1.8.10) 
 - ### Установить дополнение в  Arduino IDE  для работы с микроконтроллером ESP8266 https://github.com/esp8266/Arduino (Версия прошивки собиралась в версии дополнения 2.7.4)
 - ### Установить библиотеку для работы с [CSE7766](https://github.com/ingeniuske/CSE7766)
