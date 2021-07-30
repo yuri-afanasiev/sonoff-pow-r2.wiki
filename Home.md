@@ -1,5 +1,4 @@
-## Документация для текущей версии
-!!!Возможны неправильные данные по energy_kwh!!!
+
 ## [Как собрать bin файл](https://github.com/yuri-afanasiev/sonoff-pow-r2/wiki/Как-собрать-bin-файл)
 
 
